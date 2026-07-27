@@ -31,7 +31,7 @@ CS undergrad at **IIIT Kottayam** (Batch 2024–2028 · CGPA **8.7 / 10**) build
 
 **Core Backend**
 
-[![My Skills](https://skillicons.dev/icons?i=py,fastapi,postgres,redis,kafka,docker,nginx&perline=7)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,cpp,go,fastapi,postgres,redis,kafka,docker,nginx&perline=9)](https://skillicons.dev)
 
 **Frontend · AI / ML · Infra**
 
