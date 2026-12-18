@@ -1,142 +1,191 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&height=70&lines=Hey%2C+I'm+Razin+%F0%9F%91%8B;Backend+Engineer;CS+%40+IIIT+Kottayam+%E2%80%99028;Building+systems+that+scale" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=3&section=header" width="100%" alt="" />
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-razin--dev.vercel.app-38BDF8?style=for-the-badge&logo=vercel&logoColor=black)](https://razin-dev.vercel.app)
-&nbsp;
-[![LeetCode](https://img.shields.io/badge/LeetCode-razin121-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/razin121/)
-&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Razin_M-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/razin-mahmood/))
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3000&pause=900&color=A3A3A3&center=true&vCenter=true&width=620&height=70&lines=RAZIN+M;backend+engineer;systems+%C2%B7+inference+%C2%B7+simulation;CS+%40+IIIT+Kottayam" alt="Typing SVG" />
+
+<br/>
+
+<sub>Kerala, India &nbsp;/&nbsp; open to SWE internships</sub>
+
+<br/><br/>
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-razin--dev.vercel.app-000000?style=for-the-badge&labelColor=ffffff&logo=vercel&logoColor=000000)](https://razin-dev.vercel.app)
+[![LeetCode](https://img.shields.io/badge/LEETCODE-razin121-000000?style=for-the-badge&labelColor=ffffff&logo=leetcode&logoColor=000000)](https://leetcode.com/u/razin121/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Razin_M-000000?style=for-the-badge&labelColor=ffffff&logo=linkedin&logoColor=000000)](https://www.linkedin.com/in/razin-mahmood/)
+
+<br/>
+
+[**about**](#-about) &nbsp;·&nbsp; [**stack**](#-stack) &nbsp;·&nbsp; [**projects**](#-projects) &nbsp;·&nbsp; [**stats**](#-stats) &nbsp;·&nbsp; [**open source**](#-open-source) &nbsp;·&nbsp; [**credentials**](#-credentials)
 
 </div>
 
----
+<br/>
 
-### 🧠 About Me
+## ▪ about
 
-CS undergrad at **IIIT Kottayam** (Batch 2024–2028 · CGPA **8.7 / 10**) building systems at the intersection of backend engineering, AI/ML inference, and network simulation research.
+CS undergrad at **IIIT Kottayam** (2024 – 2028, CGPA **8.7 / 10**), working where backend engineering, ML inference and network simulation overlap.
 
-- 🔭 Currently: **Computer Vision** (YOLOv8, timm, HuggingFace) + **VANET research** comparing AODV vs GPSR over real Kochi road networks in NS-3 + SUMO
-- 🤝 **GSSoC 2026** open source contributor
-- ⚡ I gravitate toward systems problems — async runtimes, event-driven pipelines, vehicular mobility traces
-- 📍 Kerala, India &nbsp; · &nbsp; Open to **SWE internships**
+```text
+now        computer vision      YOLOv8 · timm · HuggingFace
+research   VANET routing        AODV vs GPSR · NS-3 + SUMO · real Kochi road networks
+leaning    systems problems     async runtimes · event-driven pipelines · mobility traces
+oss        GSSoC 2026           contributor
+status     open to             SWE internships
+```
 
----
+<br/>
 
-### ⚙️ Tech Stack
+## ▪ stack
 
-<div align="center">
+<details open>
+<summary><b>core backend</b></summary>
+<br/>
 
-**Core Backend**
+[![skills](https://skillicons.dev/icons?i=py,cpp,go,fastapi,postgres,redis,kafka,docker,nginx&perline=9&theme=dark)](https://skillicons.dev)
 
-[![My Skills](https://skillicons.dev/icons?i=py,cpp,go,fastapi,postgres,redis,kafka,docker,nginx&perline=9)](https://skillicons.dev)
+</details>
 
-**Frontend · AI / ML · Infra**
+<details>
+<summary><b>frontend · ml · tooling</b></summary>
+<br/>
 
-[![My Skills](https://skillicons.dev/icons?i=react,ts,tailwind,pytorch,git,linux,vscode&perline=7)](https://skillicons.dev)
+[![skills](https://skillicons.dev/icons?i=react,ts,tailwind,pytorch,git,linux,vscode&perline=7&theme=dark)](https://skillicons.dev)
 
-**Also worked with:**  LangChain · LangGraph · MongoDB · NS-3 · SUMO · Pydantic v2 · asyncpg · GitHub Actions
+</details>
 
-</div>
+<details>
+<summary><b>also worked with</b></summary>
+<br/>
 
----
+`LangChain` `LangGraph` `MongoDB` `NS-3` `SUMO` `Pydantic v2` `asyncpg` `GitHub Actions`
 
-### 🚀 Featured Projects
+</details>
 
-<table>
-<tr>
-<td width="50%">
+<br/>
 
-**[DevPulse](https://github.com/R-zin/DevPulse)**  
-Real-time Docker container monitoring dashboard. Live resource metrics, alert thresholds, GitHub Actions CI/CD.  
+## ▪ projects
+
+<sub>click to expand</sub>
+
+<details>
+<summary><b>DevPulse</b> &nbsp;—&nbsp; docker monitoring dashboard</summary>
+<br/>
+
+Real-time Docker container monitoring. Live resource metrics, alert thresholds, GitHub Actions CI/CD.
+
 `FastAPI` `Redis` `Docker` `GitHub Actions`
 
-</td>
-<td width="50%">
+[**→ repository**](https://github.com/R-zin/DevPulse)
 
-**[RoadSynth](https://github.com/R-zin/RoadSynth)**  
-Converts OpenStreetMap files → NS-3 mobility traces via the full SUMO pipeline (netconvert → SUMO → traceExporter). 74 params, 14 cross-field validators, full async exec.  
+</details>
+
+<details>
+<summary><b>RoadSynth</b> &nbsp;—&nbsp; OpenStreetMap to NS-3 mobility traces</summary>
+<br/>
+
+Runs the full SUMO pipeline (`netconvert` → SUMO → `traceExporter`) to turn OpenStreetMap files into NS-3 mobility traces. 74 parameters, 14 cross-field validators, fully async execution.
+
 `FastAPI` `SUMO` `asyncio` `Pydantic v2`
 
-</td>
-</tr>
-<tr>
+[**→ repository**](https://github.com/R-zin/RoadSynth)
 
-<td width="50%">
+</details>
 
-**[Playlist-Converter](https://github.com/R-zin/Playlist-Converter)**  
-Cross-platform playlist migration service with fuzzy track matching across streaming APIs.  
+<details>
+<summary><b>Playlist-Converter</b> &nbsp;—&nbsp; cross-platform playlist migration</summary>
+<br/>
+
+Moves playlists between streaming services, using fuzzy track matching across their APIs.
+
 `FastAPI` `Spotify API` `asyncio.gather` `rapidfuzz`
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+[**→ repository**](https://github.com/R-zin/Playlist-Converter)
 
-**[JanSewa](https://github.com/R-zin/JanSewa)**  
-Browser-automated access to Indian government services — reducing friction for citizens.  
+</details>
+
+<details>
+<summary><b>JanSewa</b> &nbsp;—&nbsp; browser automation for gov services</summary>
+<br/>
+
+Automates access to Indian government services, cutting friction for citizens.
+
 `Python` `Selenium`
 
-</td>
-<td width="50%">
+[**→ repository**](https://github.com/R-zin/JanSewa)
 
-**[Public-Infrastructure-Monitoring](https://github.com/R-zin/Public-Infrastructure-Monitoring)**  
-Scans RSS feeds from news outlets and surfaces infrastructure issues in real time.  
+</details>
+
+<details>
+<summary><b>Public-Infrastructure-Monitoring</b> &nbsp;—&nbsp; RSS issue detection</summary>
+<br/>
+
+Scans news RSS feeds and surfaces infrastructure issues in real time.
+
 `Python` `RSS` `NLP`
 
-</td>
-</tr>
-</table>
+[**→ repository**](https://github.com/R-zin/Public-Infrastructure-Monitoring)
 
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-
-<img height="170" src="https://github-readme-activity-graph.vercel.app/graph?username=R-zin&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1&langs_count=6" />
+</details>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=R-zin&theme=transparent&hide_border=true&background=0D1117&stroke=38BDF8&ring=38BDF8&fire=F97316&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=64748B" alt="GitHub Streak" />
-
-</div>
-
----
-
-### 🎯 LeetCode
+## ▪ stats
 
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/razin121?theme=dark&font=Fira+Code&ext=heatmap&border=0&radius=8" alt="LeetCode Stats" />
+<img height="170" src="https://github-readme-activity-graph.vercel.app/graph?username=R-zin&layout=compact&hide_border=true&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&title_color=ffffff&area=true&area_color=ffffff" alt="Contribution graph" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=R-zin&theme=dark&hide_border=true&background=000000&stroke=404040&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=a3a3a3&dates=737373" alt="GitHub streak" />
 
 </div>
 
-**50 Days Badge 2026** 🔥 &nbsp; · &nbsp; Primary: `Python3` &nbsp; · &nbsp; Strong in: `Dynamic Programming` · `Hash Table` · `Trees` · `Two Pointers`
-
----
-
-### 🌱 Open Source
+<details>
+<summary><b>leetcode</b></summary>
+<br/>
 
 <div align="center">
 
-[![GSSoC 2026](https://img.shields.io/badge/GSSoC%202026-Contributor-F97316?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://gssoc.girlscript.tech)
+<img src="https://leetcard.jacoblin.cool/razin121?theme=dark&font=JetBrains+Mono&ext=heatmap&border=0&radius=0" alt="LeetCode stats" />
 
 </div>
 
-Active contributor in GSSoC 2026 (GirlScript Summer of Code) — submitting PRs, reviewing issues, and collaborating across open-source Python and web projects.
+`50 Days Badge 2026` &nbsp;·&nbsp; primary language `Python3` &nbsp;·&nbsp; strongest in `Dynamic Programming` `Hash Table` `Trees` `Two Pointers`
 
----
+</details>
 
-### 📜 Certifications
+<br/>
 
-- **AWS Cloud Technical Essentials** — Amazon Web Services
-- **Nginx Fundamentals** — Udemy
+## ▪ open source
 
----
+<details>
+<summary><b>GSSoC 2026</b> &nbsp;—&nbsp; GirlScript Summer of Code contributor</summary>
+<br/>
+
+Submitting PRs, reviewing issues and collaborating across open-source Python and web projects.
+
+[![GSSoC 2026](https://img.shields.io/badge/GSSoC_2026-Contributor-000000?style=for-the-badge&labelColor=ffffff)](https://gssoc.girlscript.tech)
+
+</details>
+
+<br/>
+
+## ▪ credentials
+
+<details>
+<summary><b>certifications</b></summary>
+<br/>
+
+- AWS Cloud Technical Essentials · Amazon Web Services
+- Nginx Fundamentals · Udemy
+
+</details>
+
+<br/>
 
 <div align="center">
 
@@ -144,6 +193,8 @@ Active contributor in GSSoC 2026 (GirlScript Summer of Code) — submitting PRs,
 
 <br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=R-zin&color=38BDF8&style=flat-square&label=Profile+Views)
+![views](https://komarev.com/ghpvc/?username=R-zin&color=ffffff&labelColor=000000&style=flat-square&label=VIEWS)
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=3&section=footer" width="100%" alt="" />
 
 </div>
